@@ -1,0 +1,60 @@
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: wheat;
+    padding: 15px 30px;
+}
+
+.heading h2{
+margin: 0;
+font-size: 28px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+ 
+.container a {
+    color: wheat;
+    font-weight: 500;
+}
+
+.container a:hover{
+    color: rgb(196, 45, 143);
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: whitesmoke;
+    gap: 20px;
+    justify-content: center;
+    
+}
+
+.gallery img {
+    width: 280px;
+    height: 280px;
+object-fit: cover;
+}
+
+.namecard {
+    width: 280px;
+    background-color: white;
+    text-align: center;
+}
+ .namecard :hover {
+    color:rgb(196, 45, 143);
+ }
+
+.right {
+    background-color: black;
+    text-align: center;
+}
+
+.right p {
+    color: white;
+}
